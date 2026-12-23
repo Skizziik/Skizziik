@@ -1,5 +1,5 @@
 <!-- ======================= TITLE SCREEN ======================= -->
-<img width="100%" src="./assets/header-anim.svg" alt="SKIZZIIK" />
+<img width="100%" src="./assets/header-winter.svg" alt="SKIZZIIK" />
 
 <div align="center">
 
@@ -13,7 +13,7 @@
 
 </div>
 
-<img width="100%" src="./divider.svg" alt="" />
+<img width="100%" src="./assets/divider-winter.svg" alt="" />
 
 <!-- ======================= PLAYER 1 ======================= -->
 <div align="center">
@@ -23,7 +23,7 @@
 <table>
 <tr>
 <td width="34%" align="center">
-<img src="./assets/hero.png" width="78%" alt="hero" />
+<img src="./assets/hero-winter.png" width="78%" alt="hero" />
 </td>
 <td width="66%">
 
@@ -44,7 +44,7 @@
 </tr>
 </table>
 
-<img width="100%" src="./divider.svg" alt="" />
+<img width="100%" src="./assets/divider-winter.svg" alt="" />
 
 <!-- ======================= INVENTORY ======================= -->
 <div align="center">
@@ -68,7 +68,7 @@
 
 </div>
 
-<img width="100%" src="./divider.svg" alt="" />
+<img width="100%" src="./assets/divider-winter.svg" alt="" />
 
 <!-- ======================= HIGH SCORE ======================= -->
 <div align="center">
@@ -89,7 +89,7 @@
 
 </div>
 
-<img width="100%" src="./divider.svg" alt="" />
+<img width="100%" src="./assets/divider-winter.svg" alt="" />
 
 <!-- ======================= WORLD MAP ======================= -->
 <div align="center">
@@ -101,7 +101,7 @@
 
 </div>
 
-<img width="100%" src="./divider.svg" alt="" />
+<img width="100%" src="./assets/divider-winter.svg" alt="" />
 
 <!-- ======================= THE SNAKE GAME ======================= -->
 <div align="center">
@@ -117,7 +117,7 @@
 
 </div>
 
-<img width="100%" src="./divider.svg" alt="" />
+<img width="100%" src="./assets/divider-winter.svg" alt="" />
 
 <!-- ======================= JOIN THE PARTY ======================= -->
 <div align="center">
@@ -135,7 +135,7 @@
 <br/>
 
 <!-- ======================= GAME OVER / FOOTER ======================= -->
-<img width="100%" src="./assets/footer-anim.svg" alt="" />
+<img width="100%" src="./assets/footer-winter.svg" alt="" />
 
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=FFD34E&center=true&vCenter=true&width=600&height=40&lines=THANKS+FOR+PLAYING;CONTINUE%3F+YES" alt="game over" />
